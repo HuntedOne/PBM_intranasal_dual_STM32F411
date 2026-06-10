@@ -1,0 +1,17 @@
+# macOS metadata
+.DS_Store
+.osx.project
+
+# STM32CubeIDE build output
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# STM32CubeIDE workspace settings (machine-specific)
+.settings/
